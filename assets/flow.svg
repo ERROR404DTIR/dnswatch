@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" role="img" aria-labelledby="title desc">
+<title id="title">dnswatch workflow</title><desc id="desc">A compact animated illustration for dnswatch.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#172b46"/><stop offset="1" stop-color="#101827"/></linearGradient></defs>
+<rect x="4" y="4" width="192" height="152" rx="18" fill="url(#bg)" stroke="#83b8ff" stroke-opacity=".35"/>
+<g opacity=".18" stroke="#f5c36b" stroke-width="1"><path d="M20 28H180M20 132H180M30 18V142M170 18V142"/></g>
+<circle cx='104' cy='80' r='34' fill='none' stroke='#83b8ff' stroke-width='4'/><path d='M70 80h68M104 46c-16 18-16 50 0 68M104 46c16 18 16 50 0 68' fill='none' stroke='#83b8ff' stroke-width='3'/><path d='M145 45l18-12M145 115l18 12' stroke='#f5c36b' stroke-width='4' stroke-linecap='round'/>
+<path d="M24 142h152" stroke="#83b8ff" stroke-opacity=".35" stroke-width="2" stroke-linecap="round"/>
+<circle cx="24" cy="142" r="3" fill="#83b8ff"><animate attributeName="cx" values="24;176;24" dur="5s" repeatCount="indefinite"/></circle>
+<text x="100" y="146" fill="#e8edf5" font-family="system-ui,sans-serif" font-size="8" text-anchor="middle" letter-spacing="1">DNSWATCH</text>
+</svg>
